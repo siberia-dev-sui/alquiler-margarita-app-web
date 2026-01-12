@@ -1,0 +1,7 @@
+{
+  "name": "Alquiler Margarita - Premium Bookings",
+  "description": "Una plataforma premium para reservar los mejores alojamientos y vehículos en Isla Margarita, con asistencia inteligente de conserjería.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
